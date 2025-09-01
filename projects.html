@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title> Portfolio Projects</title>
+<style>
+
+
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #121722;
+    color: white;
+    line-height: 1.5;
+    min-height: 100vh;
+    padding: 40px 16px;
+  }
+  nav{
+    background-color: #52d4aa;
+    height: 30px;
+}
+ nav a{
+    color: black;
+    padding: 10px 50px;
+ }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    text-align: center;
+    font-weight: 900;
+    font-size: 2.5rem;
+    margin-bottom: 48px;
+    color: white;
+  }
+
+  .project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 48px 32px;
+  }
+ 
+ 
+
+  .project-card {
+    background: #121722;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+ 
+  }
+  .project-card:hover{
+   
+    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.2);
+  }
+  .project-thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  .project-content {
+    padding: 24px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    color: #52d4aa;
+  }
+  .project-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1e293b;
+  }
+  .project-description {
+    flex-grow: 1;
+    font-size: 1rem;
+    margin-bottom: 14px;
+    color: white;
+  }
+
+
+
+  
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1> Portfolio Projects</h1>
+     <nav>
+         <ul><div>
+          <a href="Home.html">Home</a>
+          <a href="About me.html">About Me</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+            <a href="contact me.html">Contact</a>
+        </nav></ul>
+          </div><br><br><br><br>
+    <section aria-label="Portfolio Projects">
+      <div class="project-list">
+
+        <article class="project-card">
+          <img src="resturant img.png" alt="img" class="project-thumb" />
+          <div class="project-content">
+            <h3 >Kitchen Chef Resturant</h3>
+            <p class="project-description">The Elegant Dining website is a clean, professional, and fully responsive web platform developed for a
+                 high-end restaurant. Designed with both aesthetics and functionality in mind, the site acts as a digital front door, 
+                 allowing customers to explore the restaurant offerings, book a table, and stay connected with the brand online.</p>
+            <i><p class="project-tech">HTML5, CSS3</p></i>
+            
+          </div>
+        </article>
+
+        
+        <article class="project-card">
+          <img src="card.png" alt="img" class="project-thumb" />
+          <div class="project-content">
+            <h3 >Eid Card</h3>
+            <p class="project-description">This greeting card aims to convey warm wishes for the celebration of Eid-ul-Adha,promoting a sense of joy and togetherness during this
+                 important occasion.<br>Qurbani is one of the holiest times of the year for Muslims and occurs during the 12th month of the lunar year.
+                 This places the Eid ul-Adha date after Eid ul-Fitr, with Eid ul-Adha being in Dhul Hijjah. </p>
+           <i> <p class="project-tech">HTML5, CSS3</p></i>
+          
+          </div>
+        </article>
+
+          <article class="project-card">
+          <img src="form2.png" alt="img" class="project-thumb" />
+          <div class="project-content">
+            <h3 >Online Admission Form</h3>
+            <p class="project-description">Online admission forms offer convenience and efficiency for both applicants
+               and educational institutions. Students can apply from anywhere with internet access, saving time and travel costs. Institutions benefit
+                from streamlined data collection, reduced errors, and faster processing times. In short 
+                 online admission forms offer a modern, efficient, and user-friendly approach to the application process.
+                 
+                  </p>
+           <i> <p class="project-tech">HTML5, CSS3</p></i>
+          
+          </div>
+        </article>
+
+
+
+
+        
+
+
+      
+    </section>
+  </div>
+</body>
+</html>
